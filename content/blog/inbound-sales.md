@@ -7,7 +7,7 @@ date: 2026-11-23 09:00
 excerpt: "Qué es inbound sales, sus cuatro etapas (identificar, conectar, explorar y asesorar) y cómo adaptar tu proceso comercial a un comprador que ya investigó."
 categories: [inbound-sales]
 tags: [inbound sales, ventas b2b, proceso de ventas, prospección, hubspot]
-featured_image: images/inbound-sales.png
+featured_image: images/inbound-sales-portada-2026.png
 featured_alt: "Inbound sales: qué es y cómo cambia tu proceso de ventas"
 seo_title: "Inbound sales: qué es y cómo funciona | INBOUND"
 seo_description: "Qué es inbound sales, sus cuatro etapas y cómo cambiar tu proceso comercial para vender a un comprador que ya investigó antes de hablar contigo."
