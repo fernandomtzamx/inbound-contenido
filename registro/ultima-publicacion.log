@@ -1,32 +1,19 @@
-fecha: 2026-11-23T00:04:02Z
-commit: 9301fecace3ab716a434353565076b3c9fde6398
+fecha: 2026-11-23T00:05:15Z
+commit: 0d645fd55ac1fdb306f1579fa5df2257e7199093
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/45086520014
+run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/45086655796
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 WP_USER recibido: s…e (7 caracteres)
 WP_APP_PASSWORD sin espacios: 24 caracteres (debe ser 24); solo letras y números: sí
-Argumentos: content/blog/inbound-marketing-para-universidades.md content/blog/inbound-sales.md content/blog/launch-pad-website-growth-driven-design.md 
+Argumentos: content/blog/inbound-sales.md 
 /home/runner/work/inbound-contenido/inbound-contenido/scripts/publish.py:259: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   if payload["status"] == "publish" and gmt > datetime.datetime.utcnow():
 Endpoint: https://www.inbound.com.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: inbound marketing para universidades
-  + etiqueta creada: marketing educativo
-  + etiqueta creada: captación de alumnos
-  + etiqueta creada: admisiones
-  + etiqueta creada: rvoe
-  + imagen subida: inbound-marketing-para-universidades.png (id 10668)
-content/blog/inbound-marketing-para-universidades.md: post creada (future) id=10669 https://www.inbound.com.mx/?p=10669 | Yoast: guardado
-  + etiqueta creada: ventas b2b
-  + etiqueta creada: proceso de ventas
-  + etiqueta creada: prospección
-  = imagen reutilizada: inbound-sales (id 3359)
-content/blog/inbound-sales.md: post creada (future) id=10670 https://www.inbound.com.mx/?p=10670 | Yoast: guardado
-  + etiqueta creada: velocidad web
-  + imagen subida: launch-pad-website-growth-driven-design.png (id 10671)
-content/blog/launch-pad-website-growth-driven-design.md: post creada (future) id=10672 https://www.inbound.com.mx/?p=10672 | Yoast: guardado
+  + imagen subida: inbound-sales-portada-2026.png (id 10673)
+content/blog/inbound-sales.md: post actualizada (future) id=10670 https://www.inbound.com.mx/?p=10670 | Yoast: guardado

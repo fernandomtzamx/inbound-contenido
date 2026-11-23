@@ -1,0 +1,19 @@
+fecha: 2026-11-23T00:05:15Z
+commit: 0d645fd55ac1fdb306f1579fa5df2257e7199093
+evento: push
+resultado: success
+run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/45086655796
+---
+WP_URL: presente
+WP_USER: presente
+WP_APP_PASSWORD: presente
+WP_USER recibido: s…e (7 caracteres)
+WP_APP_PASSWORD sin espacios: 24 caracteres (debe ser 24); solo letras y números: sí
+Argumentos: content/blog/inbound-sales.md 
+/home/runner/work/inbound-contenido/inbound-contenido/scripts/publish.py:259: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  if payload["status"] == "publish" and gmt > datetime.datetime.utcnow():
+Endpoint: https://www.inbound.com.mx/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + imagen subida: inbound-sales-portada-2026.png (id 10673)
+content/blog/inbound-sales.md: post actualizada (future) id=10670 https://www.inbound.com.mx/?p=10670 | Yoast: guardado
