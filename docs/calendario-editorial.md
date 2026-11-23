@@ -33,9 +33,9 @@ Regenerar esta tabla: `python scripts/calendario.py` (lee el estado real de cada
 | 10 | lunes 16 | CRM | Lead scoring: cómo calificar prospectos sin complicarte | lead scoring | `lead-scoring` | programada |
 | 11 | miércoles 18 | SEO y GEO | Investigación de keywords en español de México: método y herramientas | investigación de keywords | `investigacion-de-keywords-mexico` | programada |
 | 12 | viernes 20 | Industrias | Inbound marketing para clínicas y hospitales: confianza antes de la cita | inbound marketing para clínicas | `inbound-marketing-para-clinicas` | programada |
-| 13 | lunes 23 | Inbound sales | Inbound sales: qué es y cómo cambia tu proceso de ventas | inbound sales | `inbound-sales` | pendiente |
-| 14 | miércoles 25 | Desarrollo web (GDD) | Launch pad: cómo lanzar un sitio en 60 días con growth driven design | launch pad website | `launch-pad-website-growth-driven-design` | pendiente |
-| 15 | viernes 27 | Industrias | Inbound marketing para universidades y escuelas: captación 2027 | inbound marketing para universidades | `inbound-marketing-para-universidades` | pendiente |
+| 13 | lunes 23 | Inbound sales | Inbound sales: qué es y cómo cambia tu proceso de ventas | inbound sales | `inbound-sales` | programada |
+| 14 | miércoles 25 | Desarrollo web (GDD) | Launch pad: cómo lanzar un sitio en 60 días con growth driven design | launch pad website | `launch-pad-website-growth-driven-design` | programada |
+| 15 | viernes 27 | Industrias | Inbound marketing para universidades y escuelas: captación 2027 | inbound marketing para universidades | `inbound-marketing-para-universidades` | programada |
 | 16 | lunes 30 | CRM | Qué CRM elegir para una pyme en México: HubSpot, Zoho o Salesforce | crm para pymes | `que-crm-elegir-pyme-mexico` | pendiente |
 ## Diciembre 2026
 
