@@ -1,19 +1,34 @@
-fecha: 2026-11-23T00:05:15Z
-commit: 0d645fd55ac1fdb306f1579fa5df2257e7199093
+fecha: 2026-11-30T00:05:58Z
+commit: b252a5d833ed7937434be09c408e75f5d4900340
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/45086655796
+run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/46326784748
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 WP_USER recibido: s…e (7 caracteres)
 WP_APP_PASSWORD sin espacios: 24 caracteres (debe ser 24); solo letras y números: sí
-Argumentos: content/blog/inbound-sales.md 
+Argumentos: content/blog/inbound-marketing-para-saas.md content/blog/que-crm-elegir-pyme-mexico.md content/blog/seo-local-google-business-profile.md 
 /home/runner/work/inbound-contenido/inbound-contenido/scripts/publish.py:259: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   if payload["status"] == "publish" and gmt > datetime.datetime.utcnow():
 Endpoint: https://www.inbound.com.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + imagen subida: inbound-sales-portada-2026.png (id 10673)
-content/blog/inbound-sales.md: post actualizada (future) id=10670 https://www.inbound.com.mx/?p=10670 | Yoast: guardado
+  + etiqueta creada: inbound marketing para saas
+  + etiqueta creada: saas
+  + etiqueta creada: software
+  + etiqueta creada: product led growth
+  + imagen subida: inbound-marketing-para-saas.png (id 10677)
+content/blog/inbound-marketing-para-saas.md: post creada (future) id=10678 https://www.inbound.com.mx/?p=10678 | Yoast: guardado
+  + etiqueta creada: crm para pymes
+  + etiqueta creada: zoho crm
+  + etiqueta creada: salesforce
+  + imagen subida: que-crm-elegir-pyme-mexico.png (id 10679)
+content/blog/que-crm-elegir-pyme-mexico.md: post creada (future) id=10680 https://www.inbound.com.mx/?p=10680 | Yoast: guardado
+  + etiqueta creada: seo local
+  + etiqueta creada: google business profile
+  + etiqueta creada: google maps
+  + etiqueta creada: reseñas
+  + imagen subida: seo-local-google-business-profile.png (id 10681)
+content/blog/seo-local-google-business-profile.md: post creada (future) id=10682 https://www.inbound.com.mx/?p=10682 | Yoast: guardado
