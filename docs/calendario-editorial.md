@@ -36,13 +36,13 @@ Regenerar esta tabla: `python scripts/calendario.py` (lee el estado real de cada
 | 13 | lunes 23 | Inbound sales | Inbound sales: qué es y cómo cambia tu proceso de ventas | inbound sales | `inbound-sales` | programada |
 | 14 | miércoles 25 | Desarrollo web (GDD) | Launch pad: cómo lanzar un sitio en 60 días con growth driven design | launch pad website | `launch-pad-website-growth-driven-design` | programada |
 | 15 | viernes 27 | Industrias | Inbound marketing para universidades y escuelas: captación 2027 | inbound marketing para universidades | `inbound-marketing-para-universidades` | programada |
-| 16 | lunes 30 | CRM | Qué CRM elegir para una pyme en México: HubSpot, Zoho o Salesforce | crm para pymes | `que-crm-elegir-pyme-mexico` | pendiente |
+| 16 | lunes 30 | CRM | Qué CRM elegir para una pyme en México: HubSpot, Zoho o Salesforce | crm para pymes | `que-crm-elegir-pyme-mexico` | programada |
 ## Diciembre 2026
 
 | # | Fecha | Pilar | Título | Keyword | Slug | Estado |
 |---|---|---|---|---|---|---|
-| 17 | miércoles 2 | SEO y GEO | SEO local: Google Business Profile paso a paso | seo local | `seo-local-google-business-profile` | pendiente |
-| 18 | viernes 4 | Industrias | Inbound marketing para empresas de software y SaaS en México | inbound marketing para saas | `inbound-marketing-para-saas` | pendiente |
+| 17 | miércoles 2 | SEO y GEO | SEO local: Google Business Profile paso a paso | seo local | `seo-local-google-business-profile` | programada |
+| 18 | viernes 4 | Industrias | Inbound marketing para empresas de software y SaaS en México | inbound marketing para saas | `inbound-marketing-para-saas` | programada |
 | 19 | lunes 7 | Inbound marketing | Lead nurturing: secuencias de correo que sí convierten | lead nurturing | `lead-nurturing` | pendiente |
 | 20 | miércoles 9 | SEO y GEO | Schema markup: qué datos estructurados agregar y cómo | schema markup | `schema-markup-datos-estructurados` | pendiente |
 | 21 | viernes 11 | Industrias | Inbound marketing para capacitación corporativa y e-learning B2B | marketing para capacitación empresarial | `inbound-marketing-para-capacitacion-corporativa` | pendiente |
