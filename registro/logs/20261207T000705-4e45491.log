@@ -1,0 +1,36 @@
+fecha: 2026-12-07T00:07:05Z
+commit: 4e45491f7ead739ed022611798b3333072ed648c
+evento: push
+resultado: success
+run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/47720161842
+---
+WP_URL: presente
+WP_USER: presente
+WP_APP_PASSWORD: presente
+WP_USER recibido: s…e (7 caracteres)
+WP_APP_PASSWORD sin espacios: 24 caracteres (debe ser 24); solo letras y números: sí
+Argumentos: content/blog/inbound-marketing-para-capacitacion-corporativa.md content/blog/lead-nurturing.md content/blog/schema-markup-datos-estructurados.md 
+/home/runner/work/inbound-contenido/inbound-contenido/scripts/publish.py:259: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  if payload["status"] == "publish" and gmt > datetime.datetime.utcnow():
+Endpoint: https://www.inbound.com.mx/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: marketing para capacitacion empresarial
+  + etiqueta creada: capacitacion corporativa
+  + etiqueta creada: e-learning
+  + etiqueta creada: stps
+  + imagen subida: inbound-marketing-para-capacitacion-corporativa.png (id 10686)
+content/blog/inbound-marketing-para-capacitacion-corporativa.md: post creada (future) id=10687 https://www.inbound.com.mx/?p=10687 | Yoast: guardado
+  + etiqueta creada: lead nurturing
+  + etiqueta creada: email marketing
+  + etiqueta creada: automatizacion de marketing
+  + etiqueta creada: secuencias de correo
+  + imagen subida: lead-nurturing.png (id 10688)
+content/blog/lead-nurturing.md: post creada (future) id=10689 https://www.inbound.com.mx/?p=10689 | Yoast: guardado
+  + etiqueta creada: schema markup
+  + etiqueta creada: datos estructurados
+  + etiqueta creada: json-ld
+  + etiqueta creada: seo tecnico
+  + etiqueta creada: resultados enriquecidos
+  + imagen subida: schema-markup-datos-estructurados.png (id 10690)
+content/blog/schema-markup-datos-estructurados.md: post creada (future) id=10691 https://www.inbound.com.mx/?p=10691 | Yoast: guardado
