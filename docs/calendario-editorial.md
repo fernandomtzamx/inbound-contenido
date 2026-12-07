@@ -43,9 +43,9 @@ Regenerar esta tabla: `python scripts/calendario.py` (lee el estado real de cada
 |---|---|---|---|---|---|---|
 | 17 | miércoles 2 | SEO y GEO | SEO local: Google Business Profile paso a paso | seo local | `seo-local-google-business-profile` | programada |
 | 18 | viernes 4 | Industrias | Inbound marketing para empresas de software y SaaS en México | inbound marketing para saas | `inbound-marketing-para-saas` | programada |
-| 19 | lunes 7 | Inbound marketing | Lead nurturing: secuencias de correo que sí convierten | lead nurturing | `lead-nurturing` | pendiente |
-| 20 | miércoles 9 | SEO y GEO | Schema markup: qué datos estructurados agregar y cómo | schema markup | `schema-markup-datos-estructurados` | pendiente |
-| 21 | viernes 11 | Industrias | Inbound marketing para capacitación corporativa y e-learning B2B | marketing para capacitación empresarial | `inbound-marketing-para-capacitacion-corporativa` | pendiente |
+| 19 | lunes 7 | Inbound marketing | Lead nurturing: secuencias de correo que sí convierten | lead nurturing | `lead-nurturing` | programada |
+| 20 | miércoles 9 | SEO y GEO | Schema markup: qué datos estructurados agregar y cómo | schema markup | `schema-markup-datos-estructurados` | programada |
+| 21 | viernes 11 | Industrias | Inbound marketing para capacitación corporativa y e-learning B2B | marketing para capacitación empresarial | `inbound-marketing-para-capacitacion-corporativa` | programada |
 | 22 | lunes 14 | Marketing digital | Plan de marketing de contenidos 2027: calendario y recursos | plan de marketing de contenidos | `plan-marketing-de-contenidos-2027` | pendiente |
 | 23 | miércoles 16 | Desarrollo web (GDD) | Core Web Vitals en WordPress: cómo medir y mejorar la velocidad | core web vitals wordpress | `core-web-vitals-wordpress` | pendiente |
 | 24 | viernes 18 | Industrias | Inbound marketing para despachos legales: contenido que da confianza | inbound marketing para abogados | `inbound-marketing-para-despachos-legales` | pendiente |
