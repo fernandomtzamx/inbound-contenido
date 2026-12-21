@@ -1,0 +1,33 @@
+fecha: 2026-12-21T00:03:36Z
+commit: 8adada6e47fbf8590a467d0ef2d515683c927655
+evento: push
+resultado: success
+run: https://github.com/fernandomtzamx/inbound-contenido/actions/runs/50698240545
+---
+WP_URL: presente
+WP_USER: presente
+WP_APP_PASSWORD: presente
+WP_USER recibido: s…e (7 caracteres)
+WP_APP_PASSWORD sin espacios: 24 caracteres (debe ser 24); solo letras y números: sí
+Argumentos: content/blog/inbound-marketing-para-contadores.md content/blog/mejora-continua-growth-driven-design.md content/blog/smarketing-alinear-marketing-y-ventas.md 
+/home/runner/work/inbound-contenido/inbound-contenido/scripts/publish.py:259: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  if payload["status"] == "publish" and gmt > datetime.datetime.utcnow():
+Endpoint: https://www.inbound.com.mx/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: inbound marketing para contadores
+  + etiqueta creada: despachos contables
+  + etiqueta creada: marketing para contadores
+  + imagen subida: inbound-marketing-para-contadores.png (id 10707)
+content/blog/inbound-marketing-para-contadores.md: post creada (future) id=10708 https://www.inbound.com.mx/?p=10708 | Yoast: guardado
+  + etiqueta creada: mejora continua sitio web
+  + etiqueta creada: optimizacion de conversion
+  + etiqueta creada: wishlist
+  + etiqueta creada: sprints
+  + imagen subida: mejora-continua-growth-driven-design.png (id 10709)
+content/blog/mejora-continua-growth-driven-design.md: post creada (future) id=10710 https://www.inbound.com.mx/?p=10710 | Yoast: guardado
+  + etiqueta creada: smarketing
+  + etiqueta creada: sla marketing y ventas
+  + etiqueta creada: alineacion marketing ventas
+  + imagen subida: smarketing-alinear-marketing-y-ventas.png (id 10711)
+content/blog/smarketing-alinear-marketing-y-ventas.md: post creada (future) id=10712 https://www.inbound.com.mx/?p=10712 | Yoast: guardado
