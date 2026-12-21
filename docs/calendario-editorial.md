@@ -49,9 +49,9 @@ Regenerar esta tabla: `python scripts/calendario.py` (lee el estado real de cada
 | 22 | lunes 14 | Marketing digital | Plan de marketing de contenidos 2027: calendario y recursos | plan de marketing de contenidos | `plan-marketing-de-contenidos-2027` | programada |
 | 23 | miércoles 16 | Desarrollo web (GDD) | Core Web Vitals en WordPress: cómo medir y mejorar la velocidad | core web vitals wordpress | `core-web-vitals-wordpress` | programada |
 | 24 | viernes 18 | Industrias | Inbound marketing para despachos legales: contenido que da confianza | inbound marketing para abogados | `inbound-marketing-para-despachos-legales` | programada |
-| 25 | lunes 21 | Inbound sales | Smarketing: cómo alinear marketing y ventas con un SLA | smarketing | `smarketing-alinear-marketing-y-ventas` | pendiente |
-| 26 | miércoles 23 | Desarrollo web (GDD) | Ciclo de mejora continua: hipótesis, wishlist y sprints en GDD | mejora continua sitio web | `mejora-continua-growth-driven-design` | pendiente |
-| 27 | jueves 24 | Industrias | Inbound marketing para contadores y despachos fiscales | inbound marketing para contadores | `inbound-marketing-para-contadores` | pendiente |
+| 25 | lunes 21 | Inbound sales | Smarketing: cómo alinear marketing y ventas con un SLA | smarketing | `smarketing-alinear-marketing-y-ventas` | programada |
+| 26 | miércoles 23 | Desarrollo web (GDD) | Ciclo de mejora continua: hipótesis, wishlist y sprints en GDD | mejora continua sitio web | `mejora-continua-growth-driven-design` | programada |
+| 27 | jueves 24 | Industrias | Inbound marketing para contadores y despachos fiscales | inbound marketing para contadores | `inbound-marketing-para-contadores` | programada |
 | 28 | lunes 28 | Marketing digital | Automatización de marketing: los 5 flujos con los que empezar | automatización de marketing | `automatizacion-de-marketing-flujos` | pendiente |
 | 29 | miércoles 30 | SEO y GEO | Contenido que citan los LLM: estructura para AI Overviews y ChatGPT | contenido para ai overviews | `contenido-para-ai-overviews` | pendiente |
 | 30 | jueves 31 | Industrias | Marketing digital para restaurantes: reservas y pedidos sin comisión | marketing digital para restaurantes | `marketing-digital-para-restaurantes` | pendiente |
