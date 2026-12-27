@@ -52,9 +52,9 @@ Regenerar esta tabla: `python scripts/calendario.py` (lee el estado real de cada
 | 25 | lunes 21 | Inbound sales | Smarketing: cómo alinear marketing y ventas con un SLA | smarketing | `smarketing-alinear-marketing-y-ventas` | programada |
 | 26 | miércoles 23 | Desarrollo web (GDD) | Ciclo de mejora continua: hipótesis, wishlist y sprints en GDD | mejora continua sitio web | `mejora-continua-growth-driven-design` | programada |
 | 27 | jueves 24 | Industrias | Inbound marketing para contadores y despachos fiscales | inbound marketing para contadores | `inbound-marketing-para-contadores` | programada |
-| 28 | lunes 28 | Marketing digital | Automatización de marketing: los 5 flujos con los que empezar | automatización de marketing | `automatizacion-de-marketing-flujos` | pendiente |
-| 29 | miércoles 30 | SEO y GEO | Contenido que citan los LLM: estructura para AI Overviews y ChatGPT | contenido para ai overviews | `contenido-para-ai-overviews` | pendiente |
-| 30 | jueves 31 | Industrias | Marketing digital para restaurantes: reservas y pedidos sin comisión | marketing digital para restaurantes | `marketing-digital-para-restaurantes` | pendiente |
+| 28 | lunes 28 | Marketing digital | Automatización de marketing: los 5 flujos con los que empezar | automatización de marketing | `automatizacion-de-marketing-flujos` | programada |
+| 29 | miércoles 30 | SEO y GEO | Contenido que citan los LLM: estructura para AI Overviews y ChatGPT | contenido para ai overviews | `contenido-para-ai-overviews` | programada |
+| 30 | jueves 31 | Industrias | Marketing digital para restaurantes: reservas y pedidos sin comisión | marketing digital para restaurantes | `marketing-digital-para-restaurantes` | programada |
 ## Enero 2027
 
 | # | Fecha | Pilar | Título | Keyword | Slug | Estado |
